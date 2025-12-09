@@ -1,0 +1,51 @@
+{
+  "kind": "collectionType",
+  "collectionName": "content_requests",
+  "info": {
+    "singularName": "content-request",
+    "pluralName": "content-requests",
+    "displayName": "Content Request",
+    "description": "Historial de solicitudes y resultados del agente de contenido"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "attributes": {
+    "route_id": {
+      "type": "string",
+      "required": true
+    },
+    "module_id": {
+      "type": "string",
+      "required": true
+    },
+    "user_request": {
+      "type": "richtext",
+      "required": true
+    },
+    "status": {
+      "type": "enumeration",
+      "enum": [
+        "pending",
+        "fulfilled",
+        "failed"
+      ],
+      "default": "pending",
+      "required": true
+    },
+    "agent_config": {
+      "type": "json",
+      "default": {}
+    },
+    "content_package": {
+      "type": "json",
+      "default": {}
+    },
+    "lesson_markdown": {
+      "type": "richtext"
+    },
+    "error_message": {
+      "type": "richtext"
+    }
+  }
+}
